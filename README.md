@@ -4,7 +4,7 @@ O desafio consiste em criar um mini-backend de IA generativa **e** uma UI simple
 
 O repositório inicial contém apenas o essencial para que você comece a codar em segundos (FastAPI + Streamlit *Hello, world!*). Cabe a você estruturar, implementar e documentar as demais funcionalidades.
 
-Boa prova 😊  
+Boa prova 
 
 ---
 
